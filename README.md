@@ -69,6 +69,9 @@ require("kitty-runner").setup({
   -- - window = a new split within the current window (see below)
   -- - More info: https://sw.kovidgoyal.net/kitty/glossary/#term-os_window
   mode = "os-window",
+  -- Whether to wrap sent text in bracketed paste escape sequences.
+  -- Can be a boolean or a function receiving ctx = { filetype, filepath }.
+  use_bracketed_paste = true,
   -- Function to customize how lines are formatted before sending.
   -- Receives lines (table of strings) and ctx (table with filetype and filepath).
   -- Must return a string to be inserted between escape codes.
